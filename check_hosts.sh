@@ -29,3 +29,4 @@ while read -r ip host rest; do
         echo "DIFERIT: $host nu are adresa $ip"
     fi
 done < /etc/hosts
+echo "Script modificat de Dana"
